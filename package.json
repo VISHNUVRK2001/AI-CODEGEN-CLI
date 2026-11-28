@@ -1,0 +1,37 @@
+{
+  "name": "ai-codegen-cli",
+  "version": "1.0.0",
+  "description": "AI-powered terminal assistant generating clean production code, scaffolding project directories, and executing dev workflows from natural language prompts.",
+  "type": "module",
+  "main": "src/runner.js",
+  "bin": {
+    "ai-codegen": "./bin/index.js"
+  },
+  "scripts": {
+    "start": "node ./bin/index.js",
+    "codegen": "node ./bin/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VISHNUVRK2001/AI-CODEGEN-CLI.git"
+  },
+  "keywords": [
+    "ai",
+    "codegen",
+    "cli",
+    "gemini",
+    "google-ai-studio",
+    "developer-tools",
+    "scaffolding",
+    "automation",
+    "code-generator"
+  ],
+  "author": "Vishnu",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^16.4.5",
+    "fs-extra": "^11.2.0",
+    "readline-sync": "^1.4.10"
+  }
+}
